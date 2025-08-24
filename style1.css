@@ -1,0 +1,14 @@
+nav ul li a :hover{
+      content:'';
+    width: 100px;
+    height: 3px;
+    color:#ff004f;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+nav ul li a:hover ::after{
+      
+    width: 100px;
+}
